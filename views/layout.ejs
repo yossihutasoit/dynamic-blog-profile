@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title || 'Blog & Profile' %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>TechNova Solutions</h1>  <!-- Ganti dari "Dynamic Blog & Co." -->
+      <nav>
+        <a href="/">Blog</a> | <a href="/profile">Company Profile</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <%- body %>
+  </main>
+  <footer>
+    <p>&copy; 2023 TechNova Solutions. All rights reserved.</p>
+    <div class="social">
+  <a href="https://wa.me/6281375347775" target="_blank">WhatsApp</a> |  <!-- Ganti dengan link WhatsApp Anda -->
+  <a href="https://www.instagram.com/ysmncaa" target="_blank">Instagram</a>  <!-- Ganti dengan link Instagram Anda -->
+</div>
+  </footer>
+  <script src="/script.js"></script>
+</body>
+</html>

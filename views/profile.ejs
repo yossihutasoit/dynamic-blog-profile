@@ -1,0 +1,53 @@
+<!-- Hero Section -->
+<section class="hero">
+  <img src="<%= profile.heroImage %>" alt="Hero Image" class="hero-img">
+  <div class="hero-content">
+    <h1><%= profile.name %></h1>
+    <p class="tagline"><%= profile.tagline %></p>
+    <p><%= profile.description %></p>
+    <a href="#services" class="cta-btn">Explore Our Services</a>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+  <div class="stat-item">
+    <h3><%= profile.stats.projects %>+</h3>
+    <p>Projects Completed</p>
+  </div>
+  <div class="stat-item">
+    <h3><%= profile.stats.clients %>+</h3>
+    <p>Happy Clients</p>
+  </div>
+  <div class="stat-item">
+    <h3><%= profile.stats.years %>+</h3>
+    <p>Years of Experience</p>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="profile-section">
+  <h2>Our Services</h2>
+  <ul class="services">
+    <% profile.services.forEach((service, index) => { %>
+      <li onclick="openModal('<%= service.name %>', '<%= service.desc %>')" class="service-item">
+        <span class="icon"><%= service.icon %></span>
+        <h3><%= service.name %></h3>
+      </li>
+    <% }) %>
+  </ul>
+</section>
+
+<!-- Testimonial Section -->
+<section class="testimonial">
+  <blockquote><%= profile.testimonial.text %></blockquote>
+</section>
+
+<!-- Modal untuk Service Detail -->
+<div id="serviceModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+  </div>
+</div>

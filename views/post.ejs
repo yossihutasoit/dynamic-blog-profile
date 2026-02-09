@@ -1,0 +1,20 @@
+<div class="post-detail">
+  <img src="<%= post.image %>" alt="Post Image">
+  <h1><%= post.title %></h1>
+  <p><%= post.content %></p>
+  <a href="/">← Back to Blog</a>
+  
+  <div class="comments">
+    <h3>Comments</h3>
+    <ul>
+      <% comments.forEach(c => { %>
+        <li><strong><%= c.name %>:</strong> <%= c.comment %></li>
+      <% }) %>
+    </ul>
+    <form action="/post/<%= post.id %>/comment" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <textarea name="comment" placeholder="Your Comment" rows="3" required></textarea>
+      <button type="submit">Add Comment</button>
+    </form>
+  </div>
+</div>
